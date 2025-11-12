@@ -1,0 +1,76 @@
+{
+  "categories": [
+    {
+      "id": "italian-marble",
+      "name": "Italian Marble",
+      "description": "Luxurious marble imported from Italy's finest quarries",
+      "featured": true
+    },
+    {
+      "id": "indian-marble",
+      "name": "Indian Marble",
+      "description": "High-quality marble from India's best sources",
+      "featured": true
+    },
+    {
+      "id": "granite",
+      "name": "Granite",
+      "description": "Durable and elegant granite for various applications",
+      "featured": true
+    },
+    {
+      "id": "onyx",
+      "name": "Onyx",
+      "description": "Translucent and stunning onyx for special projects",
+      "featured": false
+    }
+  ],
+  "products": [
+    {
+      "id": "statuario",
+      "name": "Statuario Marble",
+      "category": "italian-marble",
+      "origin": "Italy",
+      "price": "Premium",
+      "description": "Luxurious white marble with bold grey veining",
+      "features": ["High durability", "Heat resistant", "Easy maintenance"],
+      "applications": ["Flooring", "Wall cladding", "Countertops"],
+      "image": "assets/images/products/statuario.jpg"
+    },
+    {
+      "id": "carrara",
+      "name": "Carrara Marble",
+      "category": "italian-marble",
+      "origin": "Italy",
+      "price": "Premium",
+      "description": "Classic white marble with soft grey undertones",
+      "features": ["Elegant finish", "Versatile", "Timeless beauty"],
+      "applications": ["Flooring", "Bathroom", "Kitchen"],
+      "image": "assets/images/products/carrara.jpg"
+    },
+    {
+      "id": "makrana",
+      "name": "Makrana White",
+      "category": "indian-marble",
+      "origin": "Rajasthan, India",
+      "price": "Standard",
+      "description": "Pure white marble used in the Taj Mahal",
+      "features": ["Historical significance", "Pure white", "Durable"],
+      "applications": ["Flooring", "Temples", "Monuments"],
+      "image": "assets/images/products/makrana.jpg"
+    },
+    {
+      "id": "black-galaxy",
+      "name": "Black Galaxy Granite",
+      "category": "granite",
+      "origin": "India",
+      "price": "Premium",
+      "description": "Deep black granite with golden speckles",
+      "features": ["Scratch resistant", "Low maintenance", "Elegant"],
+      "applications": ["Countertops", "Flooring", "Wall panels"],
+      "image": "assets/images/products/black-galaxy.jpg"
+    }
+  ]
+}
+
+

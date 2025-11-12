@@ -1,0 +1,204 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="page-header-background"></div>
+  <div class="container">
+    <div class="page-header-content">
+      <h1 class="animate-fade-in-up">Get In Touch</h1>
+      <p class="animate-fade-in-up">Let's discuss your marble project and bring your vision to life</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Contact Form -->
+      <div class="contact-form-wrapper">
+        <h2>Send Us a Message</h2>
+        <p class="form-intro">Fill out the form below and our team will get back to you within 24 hours.</p>
+
+        <form *ngIf="!formSubmitted" class="contact-form" (ngSubmit)="onSubmit()">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input 
+                type="text" 
+                id="name" 
+                [(ngModel)]="contactForm.name"
+                name="name"
+                placeholder="John Doe"
+                required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input 
+                type="email" 
+                id="email" 
+                [(ngModel)]="contactForm.email"
+                name="email"
+                placeholder="john@example.com"
+                required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input 
+                type="tel" 
+                id="phone" 
+                [(ngModel)]="contactForm.phone"
+                name="phone"
+                placeholder="+91 98765 43210"
+                required>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select 
+                id="subject" 
+                [(ngModel)]="contactForm.subject"
+                name="subject"
+                required>
+                <option value="">Select a subject</option>
+                <option value="quote">Request a Quote</option>
+                <option value="consultation">Book Consultation</option>
+                <option value="product">Product Inquiry</option>
+                <option value="installation">Installation Service</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea 
+              id="message" 
+              [(ngModel)]="contactForm.message"
+              name="message"
+              rows="6"
+              placeholder="Tell us about your project..."
+              required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" [disabled]="!isFormValid()">
+            Send Message
+          </button>
+        </form>
+
+        <!-- Success Message -->
+        <div *ngIf="formSubmitted" class="success-message">
+          <div class="success-icon">✓</div>
+          <h3>Thank You!</h3>
+          <p>Your message has been sent successfully. We'll get back to you soon.</p>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info-wrapper">
+        <h2>Contact Information</h2>
+        <p class="info-intro">Reach out to us through any of these channels</p>
+
+        <div class="contact-cards">
+          <div *ngFor="let info of contactInfo" class="info-card">
+            <div class="info-icon">{{ info.icon }}</div>
+            <h3>{{ info.title }}</h3>
+            <ul class="info-details">
+              <li *ngFor="let detail of info.details">{{ detail }}</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Services List -->
+        <div class="services-card">
+          <h3>Our Services</h3>
+          <ul class="services-list">
+            <li *ngFor="let service of services">
+              <span class="check-icon">✓</span>
+              {{ service }}
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Links -->
+        <div class="social-card">
+          <h3>Connect With Us</h3>
+          <div class="social-links">
+            <a href="#" class="social-link">📘 Facebook</a>
+            <a href="#" class="social-link">📷 Instagram</a>
+            <a href="#" class="social-link">💼 LinkedIn</a>
+            <a href="#" class="social-link">▶️ YouTube</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map Section -->
+<section class="map-section">
+  <div class="section-title">
+    <h2>📍 Visit Our Showroom</h2>
+    <p>Come experience our premium marble collection in person</p>
+  </div>
+  <div class="map-container">
+    <!-- Replace the src URL below with your actual Google Maps embed URL -->
+    <div class="map-placeholder">
+      <div class="map-placeholder-content">
+        <div class="placeholder-icon">🗺️</div>
+        <h3>Map Coming Soon</h3>
+        <p>Please provide your Google Maps location URL to display the map here</p>
+      </div>
+    </div>
+    <div class="map-info-overlay">
+      <div class="map-info-card">
+        <h3>Mangalam Marbles</h3>
+        <p>📍 Your Location Here</p>
+        <a href="#" class="btn btn-primary">
+          Get Directions
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Frequently Asked Questions</h2>
+      <p>Quick answers to common questions</p>
+    </div>
+    
+    <div class="faq-grid">
+      <div class="faq-item">
+        <h4>How long does delivery take?</h4>
+        <p>Delivery typically takes 7-14 days depending on your location and the product ordered.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Do you provide installation?</h4>
+        <p>Yes, we offer professional installation services by our experienced team of craftsmen.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Can I see samples first?</h4>
+        <p>Absolutely! Visit our showroom or request samples to be sent to your location.</p>
+      </div>
+      <div class="faq-item">
+        <h4>What payment methods do you accept?</h4>
+        <p>We accept bank transfers, credit/debit cards, and offer financing options for larger projects.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Do you offer custom designs?</h4>
+        <p>Yes, we specialize in custom marble designs tailored to your specific requirements.</p>
+      </div>
+      <div class="faq-item">
+        <h4>What warranty do you provide?</h4>
+        <p>We offer a comprehensive warranty on all our products and installation work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+

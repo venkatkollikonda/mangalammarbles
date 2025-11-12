@@ -1,0 +1,33 @@
+{
+  "companyName": "Mangalam Marbles",
+  "tagline": "Premium Italian & Indian Marble",
+  "founded": "2008",
+  "contact": {
+    "phone": ["+91 98765 43210", "+91 98765 43211"],
+    "email": ["info@mangalammarbles.com", "sales@mangalammarbles.com"],
+    "address": {
+      "street": "123 Marble Street",
+      "city": "City",
+      "state": "State",
+      "pincode": "12345",
+      "country": "India"
+    }
+  },
+  "businessHours": {
+    "weekdays": "Monday - Saturday: 9:00 AM - 7:00 PM",
+    "sunday": "Sunday: Closed"
+  },
+  "social": {
+    "facebook": "https://facebook.com/mangalammarbles",
+    "instagram": "https://instagram.com/mangalammarbles",
+    "linkedin": "https://linkedin.com/company/mangalammarbles",
+    "youtube": "https://youtube.com/@mangalammarbles"
+  },
+  "about": {
+    "mission": "To provide the finest quality marble and granite with exceptional service and craftsmanship.",
+    "vision": "To be the leading supplier of premium marble in the region, known for quality and reliability.",
+    "experience": "15+ years of excellence in the marble industry"
+  }
+}
+
+

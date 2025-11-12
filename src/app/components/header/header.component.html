@@ -1,0 +1,57 @@
+<header class="header" [class.scrolled]="isScrolled">
+  <div class="container">
+    <nav class="navbar">
+      <!-- Logo -->
+      <a routerLink="/" class="logo" (click)="closeMobileMenu()">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">
+          <span class="logo-main">Mangalam</span>
+          <span class="logo-sub">MARBLES</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <ul class="nav-menu" [class.active]="isMobileMenuOpen">
+        <li class="nav-item">
+          <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" (click)="closeMobileMenu()">
+            Home
+          </a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/products" routerLinkActive="active" (click)="closeMobileMenu()">
+            Products
+          </a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/gallery" routerLinkActive="active" (click)="closeMobileMenu()">
+            Gallery
+          </a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/about" routerLinkActive="active" (click)="closeMobileMenu()">
+            About Us
+          </a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/contact" routerLinkActive="active" (click)="closeMobileMenu()">
+            Contact
+          </a>
+        </li>
+      </ul>
+
+      <!-- CTA Button -->
+      <div class="nav-cta">
+        <a routerLink="/contact" class="btn btn-primary">Get Quote</a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-toggle" (click)="toggleMobileMenu()" [class.active]="isMobileMenuOpen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+

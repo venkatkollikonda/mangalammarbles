@@ -1,0 +1,87 @@
+<!-- Page Header -->
+<section class="page-header">
+  <div class="page-header-background"></div>
+  <div class="container">
+    <div class="page-header-content">
+      <h1 class="animate-fade-in-up">Project Gallery</h1>
+      <p class="animate-fade-in-up">Explore our stunning marble and granite installations</p>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="gallery-section">
+  <div class="container">
+    <!-- Category Filter -->
+    <div class="category-filter">
+      <button 
+        *ngFor="let category of categories"
+        class="category-btn"
+        [class.active]="selectedCategory === category.id"
+        (click)="selectCategory(category.id)">
+        {{ category.name }}
+      </button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid">
+      <div 
+        *ngFor="let item of filteredItems; let i = index" 
+        class="gallery-item"
+        [style.animation-delay]="(i * 0.1) + 's'"
+        (click)="openLightbox(item)">
+        <div class="gallery-image">
+          <img [src]="item.image" [alt]="item.title" onerror="this.style.display='none'">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.description }}</p>
+            </div>
+            <div class="gallery-icon">🔍</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Empty State -->
+    <div *ngIf="filteredItems.length === 0" class="empty-state">
+      <div class="empty-icon">🖼️</div>
+      <h3>No projects found</h3>
+      <p>Try selecting a different category</p>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div *ngIf="selectedImage" class="lightbox" (click)="closeLightbox()">
+  <div class="lightbox-content" (click)="$event.stopPropagation()">
+    <button class="lightbox-close" (click)="closeLightbox()">✕</button>
+    <button class="lightbox-nav lightbox-prev" (click)="previousImage()">‹</button>
+    <button class="lightbox-nav lightbox-next" (click)="nextImage()">›</button>
+    
+    <div class="lightbox-image">
+      <img [src]="selectedImage.image" [alt]="selectedImage.title">
+    </div>
+    
+    <div class="lightbox-info">
+      <h3>{{ selectedImage.title }}</h3>
+      <p>{{ selectedImage.description }}</p>
+    </div>
+  </div>
+</div>
+
+<!-- CTA Section -->
+<section class="gallery-cta">
+  <div class="container">
+    <div class="cta-content">
+      <h2>Inspired by Our Work?</h2>
+      <p>Let us bring your vision to life with our premium marble and granite solutions</p>
+      <div class="cta-buttons">
+        <a routerLink="/contact" class="btn btn-primary">Start Your Project</a>
+        <a routerLink="/products" class="btn btn-outline-light">View Products</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+

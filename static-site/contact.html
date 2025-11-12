@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Mangalam Marbles</title>
+    <meta name="description" content="Get in touch with Mangalam Marbles for premium marble solutions.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Owner Image -->
+                <div class="owner-image-container">
+                    <img src="images/owner.jpg" alt="Owner" class="owner-image">
+                </div>
+                
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">✦</span>
+                    <span class="logo-text">
+                        <span class="logo-main">Mangalam</span>
+                        <span class="logo-sub">MARBLES</span>
+                    </span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html">Home</a></li>
+                    <li class="nav-item"><a href="products.html">Products</a></li>
+                    <li class="nav-item"><a href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a href="about.html">About Us</a></li>
+                    <li class="nav-item"><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-background"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Get In Touch</h1>
+                <p>Let's discuss your marble project and bring your vision to life</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Send Us a Message</h2>
+                    <p class="form-intro">Fill out the form below and our team will get back to you within 24 hours.</p>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="quote">Request a Quote</option>
+                                    <option value="consultation">Book Consultation</option>
+                                    <option value="product">Product Inquiry</option>
+                                    <option value="installation">Installation Service</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+
+                    <div class="success-message" id="successMessage" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Thank You!</h3>
+                        <p>Your message has been sent successfully. We'll get back to you soon.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-wrapper">
+                    <h2>Contact Information</h2>
+                    <p class="info-intro">Reach out to us through any of these channels</p>
+
+                    <div class="contact-cards">
+                        <div class="info-card">
+                            <div class="info-icon">📍</div>
+                            <h3>Visit Us</h3>
+                            <ul class="info-details">
+                                <li>123 Marble Street</li>
+                                <li>City, State 12345</li>
+                                <li>India</li>
+                            </ul>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">📞</div>
+                            <h3>Call Us</h3>
+                            <ul class="info-details">
+                                <li>+91 98765 43210</li>
+                                <li>+91 98765 43211</li>
+                                <li>Mon - Sat: 9 AM - 7 PM</li>
+                            </ul>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">✉️</div>
+                            <h3>Email Us</h3>
+                            <ul class="info-details">
+                                <li>info@mangalammarbles.com</li>
+                                <li>sales@mangalammarbles.com</li>
+                                <li>support@mangalammarbles.com</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="services-card">
+                        <h3>Our Services</h3>
+                        <ul class="services-list">
+                            <li><span class="check-icon">✓</span> Marble Supply</li>
+                            <li><span class="check-icon">✓</span> Granite Supply</li>
+                            <li><span class="check-icon">✓</span> Custom Design</li>
+                            <li><span class="check-icon">✓</span> Professional Installation</li>
+                            <li><span class="check-icon">✓</span> Consultation Services</li>
+                            <li><span class="check-icon">✓</span> Maintenance & Care</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4>How long does delivery take?</h4>
+                    <p>Delivery typically takes 7-14 days depending on your location and the product ordered.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Do you provide installation?</h4>
+                    <p>Yes, we offer professional installation services by our experienced team of craftsmen.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Can I see samples first?</h4>
+                    <p>Absolutely! Visit our showroom or request samples to be sent to your location.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What payment methods do you accept?</h4>
+                    <p>We accept bank transfers, credit/debit cards, and offer financing options for larger projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <span class="logo-icon">✦</span>
+                            <span class="logo-text">
+                                <span class="logo-main">Mangalam</span>
+                                <span class="logo-sub">MARBLES</span>
+                            </span>
+                        </div>
+                        <p class="footer-desc">Your trusted partner for premium marble.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">📘</a>
+                            <a href="#" class="social-link">📷</a>
+                            <a href="#" class="social-link">💼</a>
+                            <a href="#" class="social-link">▶️</a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Our Products</h4>
+                        <ul class="footer-links">
+                            <li><a href="products.html">Italian Marble</a></li>
+                            <li><a href="products.html">Indian Marble</a></li>
+                            <li><a href="products.html">Granite</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Get In Touch</h4>
+                        <ul class="footer-contact">
+                            <li><span class="icon">📍</span><span>123 Marble Street</span></li>
+                            <li><span class="icon">📞</span><span>+91 98765 43210</span></li>
+                            <li><span class="icon">✉️</span><span>info@mangalammarbles.com</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; <span id="currentYear"></span> Mangalam Marbles. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

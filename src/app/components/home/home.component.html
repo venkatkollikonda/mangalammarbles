@@ -1,0 +1,121 @@
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-background">
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="container hero-content">
+    <div class="hero-text animate-fade-in-up">
+      <h1 class="hero-title">
+        Transform Your Space with
+        <span class="highlight">Premium Marble</span>
+      </h1>
+      <p class="hero-subtitle">
+        Discover the finest collection of Italian and Indian marble that brings 
+        timeless elegance and luxury to your home or business.
+      </p>
+      <div class="hero-buttons">
+        <a routerLink="/products" class="btn btn-primary">Explore Collection</a>
+        <a routerLink="/contact" class="btn btn-outline-light">Get Free Quote</a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll to explore</span>
+    <div class="scroll-arrow">↓</div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+  <div class="container">
+    <div class="section-title">
+      <h2>Why Choose Mangalam Marbles?</h2>
+      <p>Excellence in every aspect of marble supply and installation</p>
+    </div>
+    <div class="grid grid-4 features-grid">
+      <div *ngFor="let feature of features" class="feature-card">
+        <div class="feature-icon">{{ feature.icon }}</div>
+        <h3 class="feature-title">{{ feature.title }}</h3>
+        <p class="feature-description">{{ feature.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Collections Section -->
+<section class="collections bg-light">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Premium Collections</h2>
+      <p>Curated selection of the world's finest marble and granite</p>
+    </div>
+    <div class="grid grid-3">
+      <div *ngFor="let collection of collections" class="collection-card">
+        <div class="collection-image">
+          <img [src]="collection.image" [alt]="collection.title" onerror="this.style.display='none'">
+          <div class="collection-overlay">
+            <a [routerLink]="collection.route" class="btn btn-outline-light">View Collection</a>
+          </div>
+        </div>
+        <div class="collection-content">
+          <h3>{{ collection.title }}</h3>
+          <p>{{ collection.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats">
+  <div class="stats-background"></div>
+  <div class="container">
+    <div class="stats-grid">
+      <div *ngFor="let stat of stats" class="stat-card">
+        <div class="stat-value">{{ stat.value }}</div>
+        <div class="stat-label">{{ stat.label }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-title">
+      <h2>What Our Clients Say</h2>
+      <p>Real experiences from satisfied customers</p>
+    </div>
+    <div class="grid grid-3">
+      <div *ngFor="let testimonial of testimonials" class="testimonial-card">
+        <div class="testimonial-stars">
+          <span *ngFor="let star of [1,2,3,4,5]" class="star">⭐</span>
+        </div>
+        <p class="testimonial-content">"{{ testimonial.content }}"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">{{ testimonial.name.charAt(0) }}</div>
+          <div class="author-info">
+            <div class="author-name">{{ testimonial.name }}</div>
+            <div class="author-role">{{ testimonial.role }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+  <div class="container">
+    <div class="cta-content">
+      <h2>Ready to Transform Your Space?</h2>
+      <p>Get a free consultation and quote from our marble experts today!</p>
+      <div class="cta-buttons">
+        <a routerLink="/contact" class="btn btn-primary">Contact Us Now</a>
+        <a routerLink="/gallery" class="btn btn-outline-light">View Gallery</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+

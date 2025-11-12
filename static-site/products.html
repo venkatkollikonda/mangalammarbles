@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Mangalam Marbles</title>
+    <meta name="description" content="Explore our premium collection of Italian marble, Indian marble, granite, and more.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Owner Image -->
+                <div class="owner-image-container">
+                    <img src="images/owner.jpg" alt="Owner" class="owner-image">
+                </div>
+                
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">✦</span>
+                    <span class="logo-text">
+                        <span class="logo-main">Mangalam</span>
+                        <span class="logo-sub">MARBLES</span>
+                    </span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html">Home</a></li>
+                    <li class="nav-item"><a href="products.html" class="active">Products</a></li>
+                    <li class="nav-item"><a href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a href="about.html">About Us</a></li>
+                    <li class="nav-item"><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-cta">
+                    <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                </div>
+
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-background"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <h1 class="animate-fade-in-up">Our Premium Collection</h1>
+                <p class="animate-fade-in-up">Discover the finest selection of marble and granite from around the world</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="category-btn active" data-category="all">All Products</button>
+                <button class="category-btn" data-category="italian">Italian Marble</button>
+                <button class="category-btn" data-category="indian">Indian Marble</button>
+                <button class="category-btn" data-category="granite">Granite</button>
+                <button class="category-btn" data-category="onyx">Onyx</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="grid grid-3 products-grid" id="productsGrid">
+                <!-- Italian Marble -->
+                <div class="product-card" data-category="italian">
+                    <div class="product-image">
+                        <div class="product-badge">Premium</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Statuario Marble</h3>
+                        <p class="product-description">Luxurious white marble with bold grey veining from Italy</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> High durability</li>
+                            <li><span class="check-icon">✓</span> Heat resistant</li>
+                            <li><span class="check-icon">✓</span> Easy maintenance</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="italian">
+                    <div class="product-image">
+                        <div class="product-badge">Premium</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Carrara Marble</h3>
+                        <p class="product-description">Classic white marble with soft grey undertones</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Elegant finish</li>
+                            <li><span class="check-icon">✓</span> Versatile</li>
+                            <li><span class="check-icon">✓</span> Timeless beauty</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="italian">
+                    <div class="product-image">
+                        <div class="product-badge">Luxury</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Calacatta Gold</h3>
+                        <p class="product-description">Stunning white marble with golden veining</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Unique patterns</li>
+                            <li><span class="check-icon">✓</span> Premium quality</li>
+                            <li><span class="check-icon">✓</span> Exclusive</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Indian Marble -->
+                <div class="product-card" data-category="indian">
+                    <div class="product-image">
+                        <div class="product-badge">Standard</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Makrana White</h3>
+                        <p class="product-description">Pure white marble used in the Taj Mahal</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Historical significance</li>
+                            <li><span class="check-icon">✓</span> Pure white</li>
+                            <li><span class="check-icon">✓</span> Durable</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="indian">
+                    <div class="product-image">
+                        <div class="product-badge">Standard</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Ambaji Marble</h3>
+                        <p class="product-description">Beautiful white marble with subtle veining</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Cost-effective</li>
+                            <li><span class="check-icon">✓</span> Good quality</li>
+                            <li><span class="check-icon">✓</span> Versatile</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="indian">
+                    <div class="product-image">
+                        <div class="product-badge">Standard</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Indian Green Marble</h3>
+                        <p class="product-description">Exotic green marble with natural patterns</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Unique color</li>
+                            <li><span class="check-icon">✓</span> Natural beauty</li>
+                            <li><span class="check-icon">✓</span> Elegant</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Granite -->
+                <div class="product-card" data-category="granite">
+                    <div class="product-image">
+                        <div class="product-badge">Premium</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Black Galaxy Granite</h3>
+                        <p class="product-description">Deep black granite with golden speckles</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Scratch resistant</li>
+                            <li><span class="check-icon">✓</span> Low maintenance</li>
+                            <li><span class="check-icon">✓</span> Elegant</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="granite">
+                    <div class="product-image">
+                        <div class="product-badge">Standard</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Kashmir White Granite</h3>
+                        <p class="product-description">Light granite with burgundy and grey flecks</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Versatile</li>
+                            <li><span class="check-icon">✓</span> Durable</li>
+                            <li><span class="check-icon">✓</span> Beautiful</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="granite">
+                    <div class="product-image">
+                        <div class="product-badge">Standard</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Absolute Black Granite</h3>
+                        <p class="product-description">Pure black granite with uniform appearance</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Consistent color</li>
+                            <li><span class="check-icon">✓</span> Durable</li>
+                            <li><span class="check-icon">✓</span> Modern look</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Onyx -->
+                <div class="product-card" data-category="onyx">
+                    <div class="product-image">
+                        <div class="product-badge">Luxury</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">White Onyx</h3>
+                        <p class="product-description">Translucent white onyx with natural veining</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Translucent</li>
+                            <li><span class="check-icon">✓</span> Backlit compatible</li>
+                            <li><span class="check-icon">✓</span> Unique</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="onyx">
+                    <div class="product-image">
+                        <div class="product-badge">Luxury</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Honey Onyx</h3>
+                        <p class="product-description">Warm honey-colored onyx with beautiful banding</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Warm tones</li>
+                            <li><span class="check-icon">✓</span> Decorative</li>
+                            <li><span class="check-icon">✓</span> Exclusive</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="onyx">
+                    <div class="product-image">
+                        <div class="product-badge">Luxury</div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-name">Green Onyx</h3>
+                        <p class="product-description">Vibrant green onyx with striking patterns</p>
+                        <ul class="product-features">
+                            <li><span class="check-icon">✓</span> Bold color</li>
+                            <li><span class="check-icon">✓</span> Artistic</li>
+                            <li><span class="check-icon">✓</span> Statement piece</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Quote</a>
+                            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Banner -->
+    <section class="features-banner">
+        <div class="container">
+            <div class="features-banner-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🚚</div>
+                    <div class="feature-text">
+                        <h4>Free Delivery</h4>
+                        <p>On orders above ₹50,000</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💎</div>
+                    <div class="feature-text">
+                        <h4>Premium Quality</h4>
+                        <p>100% authentic materials</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔧</div>
+                    <div class="feature-text">
+                        <h4>Expert Installation</h4>
+                        <p>Professional service included</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⏰</div>
+                    <div class="feature-text">
+                        <h4>Quick Delivery</h4>
+                        <p>Fast and reliable shipping</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="products-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Help Choosing?</h2>
+                <p>Our marble experts are here to help you find the perfect stone for your project</p>
+                <a href="contact.html" class="btn btn-primary">Talk to an Expert</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as home page) -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <span class="logo-icon">✦</span>
+                            <span class="logo-text">
+                                <span class="logo-main">Mangalam</span>
+                                <span class="logo-sub">MARBLES</span>
+                            </span>
+                        </div>
+                        <p class="footer-desc">
+                            Your trusted partner for premium Italian and Indian marble.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">📘</a>
+                            <a href="#" class="social-link">📷</a>
+                            <a href="#" class="social-link">💼</a>
+                            <a href="#" class="social-link">▶️</a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Our Products</h4>
+                        <ul class="footer-links">
+                            <li><a href="products.html">Italian Marble</a></li>
+                            <li><a href="products.html">Indian Marble</a></li>
+                            <li><a href="products.html">Granite</a></li>
+                            <li><a href="products.html">Onyx</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Get In Touch</h4>
+                        <ul class="footer-contact">
+                            <li><span class="icon">📍</span><span>123 Marble Street, City</span></li>
+                            <li><span class="icon">📞</span><span>+91 98765 43210</span></li>
+                            <li><span class="icon">✉️</span><span>info@mangalammarbles.com</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; <span id="currentYear"></span> Mangalam Marbles. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
